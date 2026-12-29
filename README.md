@@ -41,7 +41,7 @@ Other pill apps try to *name* the pill from a big database, and need one for eve
 | other colour (6 units) | 97% | 3% |
 | 10 units darker or lighter | 98% | 2% |
 
-One unit of colour is about the smallest step a trained eye can see.
+A colour difference of about 2 units is just visible when two patches touch.
 
 **Real photos.** 822 groups from photos in which several pills lie together in a plastic box: all 645 groups of different pills were called different, and 5% of the 177 groups of equal pills were wrongly called different. This is weaker proof than it sounds. The different ones mostly had clearly different colours, the equal ones were only two kinds, and I set the wider limits for photos without plain paper while looking at these photos. Wrong outlines, which the user can see, were left out.
 
