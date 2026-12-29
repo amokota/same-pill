@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Same Pill? Compare the new refill with the old one</title>
+<meta name="description" content="Put one old pill next to the new ones, take one photo and see whether colour, size and shape are the same.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="name">Same Pill?</p>
+  <h1>New box. Is it the same pill?</h1>
+  <p class="lead">Put one pill from the old box on the left and two or three from the new box next to it. One photo compares their colour, size and shape.</p>
+  <div class="row"><label class="btn primary">Take or choose a photo<input type="file" id="file" accept="image/*"></label><button class="btn" id="different">Example: different</button><button class="btn" id="same">Example: the same</button></div>
+  <p class="quiet">The photo stays on your device. Nothing is sent anywhere.</p>
+</header>
+<main>
+  <section><canvas id="photo" role="img" aria-label="Your photo with every pill outlined"></canvas><p class="quiet">Is a pill missing? Press it in the photo.</p><button class="btn" id="again" hidden>Start over with this photo</button></section>
+  <section id="result" aria-live="polite"></section>
+</main>
+<section class="pills" id="pills" hidden><h2>Compare the marks yourself</h2><p class="quiet">Letters, numbers and lines are stamped into most pills. This page does not read them. Each pill is enlarged and turned so that the marks line up, as far as possible, so you can.</p><div id="cards"></div></section>
+<section class="notes">
+  <h2>For a good photo</h2>
+  <ul><li>Plain paper in another colour than the pills. Leave gaps between them.</li><li>Phone straight above, about 30 cm away, no flash, all pills in the same light.</li><li>Lay the pills the same way up if their two sides differ.</li></ul>
+  <h2>What it does not know</h2>
+  <ul><li>Two different medicines can look alike. "Looks the same" is not proof; the name and strength on the box are what counts.</li><li>The same medicine can look different, because each maker chooses its own colour and shape. A different look is a reason to ask your pharmacist, not a reason to stop taking it.</li><li>It is not a medical device.</li></ul>
+</section>
+<script type="module" src="app.js"></script>
+</body>
+</html>

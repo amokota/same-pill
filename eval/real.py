@@ -1,0 +1,4 @@
+"""The shipped limits on real photos. python eval/real.py photos.json ..."""
+import sys, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).parent)); from compare import *; from paper import judge
+G = groups(load(sys.argv[1:])); J = judge([dict(pills=[g[0], *g[1]], plain=g[0]["plain"]) for g in G]); print("photos seen as plain", np.mean([g[0]["plain"] for g in G]).round(3))
+for n, w in (("same", 0), ("different", 1)): v = [j for j, g in zip(J, G) if g[2] == w]; print(f"{n}: {len(v)} groups, {len({g[3:] for g in G if g[2] == w})} kinds or pairs of kinds; called different {np.mean([j['verdict'] == 'different' for j in v]):.0%}, unsure {np.mean([j['verdict'] == 'unsure' for j in v]):.0%}, same {np.mean([j['verdict'] == 'same' for j in v]):.0%}; main reason", dict(collections.Counter(j["most"] for j in v if j["verdict"] == "different")))
